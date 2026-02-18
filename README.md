@@ -17,6 +17,7 @@ Le stress hydrique est un facteur clé limitant la croissance des plantes. Ce pr
 
 - Appliquer des techniques d’apprentissage machine pour classifier les échantillons et détecter des patterns complexes.
 
+---
 
 ### Méthodologie
 
@@ -35,7 +36,7 @@ Le stress hydrique est un facteur clé limitant la croissance des plantes. Ce pr
 
 ---
 
-##### Datasets utilisés
+### Datasets utilisés
 
 Source : Gene Expression Omnibus (GEO) ou bases publiques similaires
 
@@ -47,30 +48,30 @@ Minimum 6 échantillons par condition
 
 ---
 
-#### Nettoyage des données
+### Nettoyage des données
 
 À venir – filtrage, normalisation et vérification de la qualité des échantillons.
 
 ---
 
-#### Visualisations
+### Visualisations
 
 À venir – heatmaps, PCA plots, clustering plots.
 
 ---
 
-#### Scripts
+### Scripts
 
 À venir – analyses statistiques, ML et visualisation.
 
 ---
 
-#### Notes
+### Notes
 
 À venir – documentation du workflow et journal de bord.
 
 ---
 
-#### Bibliographie
+### Bibliographie
 
 À venir – GEO, articles scientifiques sur le stress hydrique et transcriptomique.
